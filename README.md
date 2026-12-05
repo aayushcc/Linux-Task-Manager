@@ -8,5 +8,6 @@ Proposed system:
   1. A task/processes list like htop  but in a GUI. We'll either use GTK or QT.
   2. Each process can be killed from the manager by right clicking orr with a button on right side of process component.
   3. Implemented in Rust.
-  4. Add visualization like btop? Add ram usage and network speed?
+  4. System should be secure by design, must read a book or watch lectures for this.
+  5. Add visualization like btop? Add ram usage and network speed?
    
