@@ -1,3 +1,5 @@
 # Linux Task Manager
 
-Current state: Requirement analysis and Functional Modeling started. 
+(Formatting is weird in System Design because I use obsidian and it's a solo project anyway)
+
+Current state: Creating requirements
